@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pkl
+*.db
+data/customers.csv
+data/cross_sell_output.csv
+.venv/
+*.pyc

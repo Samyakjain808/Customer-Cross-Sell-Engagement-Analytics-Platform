@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+plotly
+dash
+dash-bootstrap-components
+pydantic
+joblib
+groq
+python-dotenv
+pytest
+httpx
+requests
